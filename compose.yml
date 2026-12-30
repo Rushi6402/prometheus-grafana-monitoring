@@ -47,6 +47,10 @@ services:
     build: ./app
     labels:
       prometheus.port: "3001"
+  site-exporter:
+    build: ./exporter
+    labels:
+      prometheus.port: "3001"
 volumes:
   prom-data:
   grafana-data:
